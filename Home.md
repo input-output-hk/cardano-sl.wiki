@@ -1,6 +1,6 @@
 # Guide to the codebase
 
-Note: we use words `patak`, `bardaq`, and `skovoroda` throughout the code. You are greatly encouraged to use them too even if you don't understand them. They make the code more robust, performant, and generally better.
+Note: we use words `patak`, `bardaq`, and `skovoroda` throughout the code. You are greatly encouraged to use them too even if you don't understand them. They make the code more robust, performant, and generally better in ways too numerous to be listed here.
 
 ---
 
