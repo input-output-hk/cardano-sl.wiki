@@ -35,4 +35,4 @@ Ok, so what we have now is the following:
 
 9. `Launcher`: this is the main entry point, it defines functions which may be needed for executables.
 
-10: Executables: `pos-node` and `pos-demo`. `pos-node` is a single node. `pos-demo` runs several nodes.
+10. Executables: `pos-node` and `pos-demo`. `pos-node` is a single node. `pos-demo` runs several nodes.
