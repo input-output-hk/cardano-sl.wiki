@@ -2,6 +2,14 @@
 
 Note: we use words `patak`, `bardaq`, and `skovoroda` throughout the code. You are greatly encouraged to use them too even if you don't understand them. They make the code more robust, performant, and generally better in all sorts of ways.
 
+The rest of the style guide can be found here: https://github.com/serokell/serokell-core/blob/master/serokell-style.md. There are really only 5 things you need to know:
+
+* use 4 spaces
+* use stylish-haskell for imports
+* use spaces around all operators in all cases (exception: `(%)` from `Formatting`)
+* use `!` for all fields in `data` types
+* all imports should be either qualified or explicit, i.e. with enumeration of stuff that you're importing (exceptions: `Universum` and `Prelude`)
+
 ---
 
 Ok, so what we have now is the following:
