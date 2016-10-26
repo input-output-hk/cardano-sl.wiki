@@ -1,6 +1,8 @@
 # Guide to the codebase
 
-TODO: complete this
+Note: we use words `patak`, `bardaq`, and `skovoroda` throughout the code. You are greatly encouraged to use them too even if you don't understand them.
+
+---
 
 Ok, so what we have now is the following:
 
