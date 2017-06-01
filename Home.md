@@ -1,4 +1,4 @@
-### IMPORTANT! Actual Cardano SL documentation is living here: https://cardano-docs.iohk.io. Its repository: https://github.com/input-output-hk/cardano-docs.iohk.io.
+### IMPORTANT! Actual Cardano SL documentation is living here: https://cardanodocs.com. Its repository: https://github.com/input-output-hk/cardanodocs.com.
 
 # Guide to the codebase
 
