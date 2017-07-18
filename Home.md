@@ -1,3 +1,7 @@
+# Cardano SL internal documents
+
+* [How to generate genesis](generate-genesis)
+
 ### IMPORTANT! Actual Cardano SL documentation is living here: https://cardanodocs.com. Its repository: https://github.com/input-output-hk/cardanodocs.com.
 
 UPDATE: see https://serokell.slack.com/files/gromak/F2US6DCLT/Overview_of_pos-prototype_code for an updated version.
