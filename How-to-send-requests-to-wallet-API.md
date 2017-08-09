@@ -49,7 +49,9 @@ Please see [Usage Scenario](https://cardanodocs.com/technical/wallet-frontend/#w
 
 ## Send requests via curl
 
-You can send requests via [`curl`](https://curl.haxx.se/) as well. Please note that since `cardano-sl-0.6` we are using TLS. This is an example of request (via SSL connection without certificate):
+You can send requests via [`curl`](https://curl.haxx.se/) as well. Default port for the wallet API is `8090`.
+
+Please note that since `cardano-sl-0.6` we are using TLS. This is an example of request (via SSL connection without certificate):
 
 ```
 $ curl -k -v https://localhost:8090/api/settings/sync/progress
@@ -61,8 +63,6 @@ Possible response:
 Response:
 {"Right":{"_spLocalCD":{"getChainDifficulty":19273},"_spNetworkCD":{"getChainDifficulty":19273},"_spPeers":0}}
 ```
-
-Default port for the wallet API is `8090`.
 
 Please see [online documentation for wallet API](https://cardanodocs.com/technical/wallet/api/) for complete information.
 
