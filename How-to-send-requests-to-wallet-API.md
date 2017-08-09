@@ -1,1 +1,56 @@
-Pending.
+## Preparing
+
+Clone `cardano-sl` repository:
+
+```
+$ git@github.com:input-output-hk/cardano-sl.git
+$ cd cardano-sl
+```
+
+Build Daedalus bridge for wallet API (please make sure you have [`npm`](https://www.npmjs.com/) program):
+
+```
+$ ./scripts/clean/daedalus-bridge.sh
+$ ./scripts/build/daedalus-bridge.sh
+```
+
+Run [`tmux`](https://github.com/tmux/tmux):
+
+```
+$ tmux
+```
+
+Then launch nodes:
+
+```
+$ ./scripts/launch/demo-with-wallet-api.sh
+```
+
+## Send Requests via nodejs
+
+Run `node` and activate an API:
+
+```
+$ node
+> var api = require('./daedalus/output/Daedalus.ClientApi')
+```
+
+Now you can send requests, for example:
+
+```
+> api.getWallets().then(console.log).catch(console.log)
+```
+
+Please see [Usage Scenario](https://cardanodocs.com/technical/wallet-frontend/#wallet-frontend-api-usage-scenario) for more examples.
+
+## Send requests via curl
+
+You can sends requests via [`curl`](https://curl.haxx.se/), for example:
+
+```
+$ curl -v http://localhost:8090/api/settings/sync/progress
+```
+
+Default port for the wallet API is `8090`.
+
+Please see [online documentation for wallet API](https://cardanodocs.com/technical/wallet/api/) for complete information.
