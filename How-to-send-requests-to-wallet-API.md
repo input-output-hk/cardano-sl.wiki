@@ -63,3 +63,7 @@ Response:
 Default port for the wallet API is `8090`.
 
 Please see [online documentation for wallet API](https://cardanodocs.com/technical/wallet/api/) for complete information.
+
+## Send requests via Postman
+
+You can send requests using [Postman](https://www.getpostman.com/) program as well.
