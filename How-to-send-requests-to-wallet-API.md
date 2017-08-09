@@ -49,10 +49,10 @@ Please see [Usage Scenario](https://cardanodocs.com/technical/wallet-frontend/#w
 
 ## Send requests via curl
 
-You can send requests via [`curl`](https://curl.haxx.se/) as well, for example:
+You can send requests via [`curl`](https://curl.haxx.se/) as well. Please note that since `cardano-sl-0.6` we are using TLS. This is an example of request:
 
 ```
-$ curl -v http://localhost:8090/api/settings/sync/progress
+$ curl -k -v https://localhost:8090/api/settings/sync/progress
 ```
 
 Possible response:
