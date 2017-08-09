@@ -3,7 +3,7 @@
 Clone [`cardano-sl`](https://github.com/input-output-hk/cardano-sl/) repository:
 
 ```
-$ git@github.com:input-output-hk/cardano-sl.git
+$ git clone git@github.com:input-output-hk/cardano-sl.git
 $ cd cardano-sl
 ```
 
@@ -29,6 +29,8 @@ $ ./scripts/launch/demo-with-wallet-api.sh
 By default 3 nodes will be started.
 
 ## Send Requests via Node.js
+
+Please make sure you have installed [Node.js](https://nodejs.org/).
 
 Run `node` and activate an API:
 
