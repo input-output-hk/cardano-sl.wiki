@@ -1,6 +1,6 @@
 ## Preparing
 
-Clone `cardano-sl` repository:
+Clone [`cardano-sl`](https://github.com/input-output-hk/cardano-sl/) repository:
 
 ```
 $ git@github.com:input-output-hk/cardano-sl.git
@@ -26,7 +26,9 @@ Then launch nodes:
 $ ./scripts/launch/demo-with-wallet-api.sh
 ```
 
-## Send Requests via nodejs
+By default 3 nodes will be started.
+
+## Send Requests via Node.js
 
 Run `node` and activate an API:
 
@@ -45,10 +47,17 @@ Please see [Usage Scenario](https://cardanodocs.com/technical/wallet-frontend/#w
 
 ## Send requests via curl
 
-You can sends requests via [`curl`](https://curl.haxx.se/), for example:
+You can send requests via [`curl`](https://curl.haxx.se/) as well, for example:
 
 ```
 $ curl -v http://localhost:8090/api/settings/sync/progress
+```
+
+Possible response:
+
+```
+Response:
+{"Right":{"_spLocalCD":{"getChainDifficulty":19273},"_spNetworkCD":{"getChainDifficulty":19273},"_spPeers":0}}
 ```
 
 Default port for the wallet API is `8090`.
