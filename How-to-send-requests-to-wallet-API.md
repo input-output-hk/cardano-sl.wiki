@@ -7,13 +7,6 @@ $ git clone git@github.com:input-output-hk/cardano-sl.git
 $ cd cardano-sl
 ```
 
-Build Daedalus bridge for wallet API (please make sure you have [`npm`](https://www.npmjs.com/) program):
-
-```
-$ ./scripts/clean/daedalus-bridge.sh
-$ ./scripts/build/daedalus-bridge.sh
-```
-
 Run [`tmux`](https://github.com/tmux/tmux):
 
 ```
@@ -30,7 +23,14 @@ By default 3 nodes will be started.
 
 ## Send Requests via Node.js
 
-Please make sure you have installed [Node.js](https://nodejs.org/).
+Please make sure you have installed [`nodejs`](https://nodejs.org/) and [`npm`](https://www.npmjs.com/) programs. Tested with `nodejs 4.2.6` and npm `3.10.3`.
+
+Build Daedalus bridge for wallet API:
+
+```
+$ ./scripts/clean/daedalus-bridge.sh
+$ ./scripts/build/daedalus-bridge.sh
+```
 
 Run `node` and activate an API:
 
