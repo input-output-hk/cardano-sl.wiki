@@ -66,7 +66,6 @@ $ curl -k -v https://localhost:8090/api/settings/sync/progress
 Possible response:
 
 ```
-Response:
 {"Right":{"_spLocalCD":{"getChainDifficulty":19273},"_spNetworkCD":{"getChainDifficulty":19273},"_spPeers":0}}
 ```
 
