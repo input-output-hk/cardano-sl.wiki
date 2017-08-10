@@ -11,4 +11,10 @@ Build it:
 $ ./scripts/build/cardano-sl.sh
 ```
 
-Now you have `cardano-explorer*` executables in `.stack-work` subdirectory (for example, `.stack-work/install/x86_64-linux/lts-8.13/8.0.2/bin`).
+Now you have `cardano-explorer*` executables.
+
+To see help information run it:
+
+```
+$ stack exec -- cardano-explorer --help
+```
