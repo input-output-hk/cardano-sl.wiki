@@ -28,3 +28,7 @@ Then run explorer:
 ```
 $ ./start-dev.sh
 ```
+
+## Send requests to Explorer API
+
+Please see [this article](https://github.com/input-output-hk/cardano-sl/wiki/How-to-send-requests-to-Explorer-API).
