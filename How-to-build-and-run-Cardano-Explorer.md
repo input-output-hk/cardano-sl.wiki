@@ -15,9 +15,16 @@ $ ./scripts/build/cardano-sl.sh
 
 ## Run
 
-Now you can run explorer in development mode (please make sure you have installed [`tmux`](https://github.com/tmux/tmux) program):
+Now you can run explorer in development mode.
+
+Run [`tmux`](https://github.com/tmux/tmux):
 
 ```
 $ tmux
+```
+
+Then run explorer:
+
+```
 $ ./start-dev.sh
 ```
