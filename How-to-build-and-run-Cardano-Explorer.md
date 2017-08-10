@@ -13,14 +13,6 @@ Build it:
 $ ./scripts/build/cardano-sl.sh
 ```
 
-Now you have `cardano-explorer*` executables.
-
-To see help information run it:
-
-```
-$ stack exec -- cardano-explorer --help
-```
-
 ## Run
 
 Now you can run explorer in development mode. Please make sure you have installed [`tmux`](https://github.com/tmux/tmux) program:
