@@ -6,5 +6,5 @@ Please make sure you have installed [`yarn`](https://yarnpkg.com/lang/en/docs/in
 
 ```
 $ cd cardano-sl-explorer
-$ ./frontend/scripts/build-frontend-simple.sh   ./scripts/build-frontend-simple.sh
+$ ./frontend/scripts/build-frontend-simple.sh
 ```
