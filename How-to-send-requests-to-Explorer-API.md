@@ -1,10 +1,10 @@
 ## Preparing
 
-Clone [`cardano-sl`](https://github.com/input-output-hk/cardano-sl/) repository:
+Clone [`cardano-sl-explorer`](https://github.com/input-output-hk/cardano-sl-explorer) repository:
 
 ```
-$ git clone git@github.com:input-output-hk/cardano-sl.git
-$ cd cardano-sl
+$ git clone git@github.com:input-output-hk/cardano-sl-explorer.git
+$ cd cardano-sl-explorer
 ```
 
 Build it:
@@ -13,19 +13,19 @@ Build it:
 $ ./scripts/build/cardano-sl.sh
 ```
 
+Now you can run explorer in development mode.
+
 Run [`tmux`](https://github.com/tmux/tmux):
 
 ```
 $ tmux
 ```
 
-Then launch nodes:
+Then run explorer:
 
 ```
-$ ./scripts/launch/demo-with-wallet-api.sh
-```
-
-By default 3 nodes will be started.
+$ ./start-dev.sh
+``` 
 
 ## Send requests via curl
 
