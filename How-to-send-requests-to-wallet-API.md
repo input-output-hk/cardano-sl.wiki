@@ -60,7 +60,7 @@ You can send requests via [`curl`](https://curl.haxx.se/) as well. Default port 
 Please note that since `cardano-sl-0.6` we are using TLS. This is an example of request (via SSL connection without certificate):
 
 ```
-$ curl -k -v https://localhost:8090/api/settings/sync/progress
+$ curl -k https://localhost:8090/api/settings/sync/progress
 ```
 
 Possible response:
