@@ -1,3 +1,5 @@
+## Build
+
 Clone [`cardano-sl-explorer`](https://github.com/input-output-hk/cardano-sl-explorer) repository:
 
 ```
@@ -18,6 +20,8 @@ To see help information run it:
 ```
 $ stack exec -- cardano-explorer --help
 ```
+
+## Run
 
 Now you can run explorer in development mode. Please make sure you have installed [`tmux`](https://github.com/tmux/tmux) program:
 
