@@ -27,7 +27,7 @@ $ ./scripts/launch/demo-with-wallet-api.sh
 
 By default 3 nodes will be started.
 
-## Send Requests via Node.js
+## Send requests via Node.js
 
 Please make sure you have installed [`nodejs`](https://nodejs.org/) and [`npm`](https://www.npmjs.com/) programs. Tested with `nodejs 4.2.6` and `npm 3.10.3`.
 
