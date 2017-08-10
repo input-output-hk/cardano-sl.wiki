@@ -1,6 +1,31 @@
-## Prerequisites
+## Preparing
 
-Assumed that you already [built and ran Explorer](https://github.com/input-output-hk/cardano-sl/wiki/How-to-build-and-run-Cardano-Explorer).
+Clone [`cardano-sl`](https://github.com/input-output-hk/cardano-sl/) repository:
+
+```
+$ git clone git@github.com:input-output-hk/cardano-sl.git
+$ cd cardano-sl
+```
+
+Build it:
+
+```
+$ ./scripts/build/cardano-sl.sh
+```
+
+Run [`tmux`](https://github.com/tmux/tmux):
+
+```
+$ tmux
+```
+
+Then launch nodes:
+
+```
+$ ./scripts/launch/demo-with-wallet-api.sh
+```
+
+By default 3 nodes will be started.
 
 ## Send requests via curl
 
@@ -19,3 +44,7 @@ Possible response:
 ```
 
 Please see [online documentation for Explorer API](https://cardanodocs.com/technical/explorer/api/) for complete information.
+
+## Send requests via Postman
+
+You can send requests using [Postman](https://www.getpostman.com/) program as well.
