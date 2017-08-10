@@ -7,6 +7,12 @@ $ git clone git@github.com:input-output-hk/cardano-sl.git
 $ cd cardano-sl
 ```
 
+Build it:
+
+```
+$ ./scripts/build/cardano-sl.sh
+```
+
 Run [`tmux`](https://github.com/tmux/tmux):
 
 ```
