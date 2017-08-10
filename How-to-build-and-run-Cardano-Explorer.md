@@ -18,3 +18,10 @@ To see help information run it:
 ```
 $ stack exec -- cardano-explorer --help
 ```
+
+Now you can run explorer in development mode. Please make sure you have installed [`tmux`](https://github.com/tmux/tmux) program:
+
+```
+$ tmux
+$ ./start-dev.sh
+```
