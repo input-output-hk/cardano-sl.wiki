@@ -27,6 +27,8 @@ Then run explorer:
 $ ./start-dev.sh
 ``` 
 
+For more details about installation and launching please see [Explorer README](https://github.com/input-output-hk/cardano-sl/blob/master/explorer/README.md).
+
 ## Send requests via curl
 
 You can send requests via [`curl`](https://curl.haxx.se/). Default port for explorer API is `8100`.
