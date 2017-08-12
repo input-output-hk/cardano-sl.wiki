@@ -7,7 +7,7 @@ $ git clone git@github.com:input-output-hk/cardano-sl.git
 $ cd cardano-sl/explorer
 ```
 
-Build it:
+Build explorer:
 
 ```
 $ ./scripts/build/cardano-sl.sh
