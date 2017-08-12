@@ -1,10 +1,10 @@
 ## Preparing
 
-Clone [`cardano-sl-explorer`](https://github.com/input-output-hk/cardano-sl-explorer) repository:
+Clone [`cardano-sl`](https://github.com/input-output-hk/cardano-sl) repository:
 
 ```
-$ git clone git@github.com:input-output-hk/cardano-sl-explorer.git
-$ cd cardano-sl-explorer
+$ git clone git@github.com:input-output-hk/cardano-sl.git
+$ cd cardano-sl/explorer
 ```
 
 Build it:
