@@ -5,6 +5,6 @@ You should build frontend part of Explorer to work with web UI via browser. Assu
 Please make sure you have installed [`yarn`](https://yarnpkg.com/lang/en/docs/install/) program. Then do:
 
 ```
-$ cd cardano-sl/frontend
+$ cd cardano-sl/explorer/frontend
 $ ./scripts/build-explorer-frontend.sh
 ```
