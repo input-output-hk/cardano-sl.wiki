@@ -13,7 +13,7 @@ $ cd explorer/frontend
 $ ./scripts/build-explorer-frontend.sh
 ```
 
-## Run
+## Run frontend
 
 Now run explorer:
 
