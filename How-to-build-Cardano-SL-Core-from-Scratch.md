@@ -38,18 +38,18 @@ Now you have to prepare for building. You should do these preparing steps only o
 
 ### Preparing: Nix
 
-First of all, you have to install `nix` program:
+First of all, you have to install [`nix`](https://nixos.org/nix/) program:
 
 ```
 $ curl https://nixos.org/nix/install | sh
 $ . /home/USER/.nix-profile/etc/profile.d/nix.sh
 ```
 
-where `USER` is your username in Ubuntu.
+where `USER` is your username.
 
 ### Preparing: Environment and Compiler
 
-Now you have to setup build environment and install Haskell compiler with these commands:
+Now you have to setup build environment and install Haskell compiler:
 
 ```
 $ cd cardano-sl
@@ -68,7 +68,7 @@ nix:
 
 Save file and close it.
 
-Now do this command:
+Then do this command:
 
 ```
 $ export TMPDIR=/tmp
