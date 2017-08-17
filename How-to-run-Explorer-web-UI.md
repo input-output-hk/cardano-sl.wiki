@@ -12,3 +12,11 @@ $ stack exec -- cardano-explorer-hs2purs --bridge-path explorer/frontend/src/Gen
 $ cd explorer/frontend
 $ ./scripts/build-explorer-frontend.sh
 ```
+
+## Run
+
+Now run explorer:
+
+```
+$ 
+```
