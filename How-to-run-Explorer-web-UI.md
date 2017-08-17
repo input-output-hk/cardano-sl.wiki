@@ -21,4 +21,6 @@ Now run frontend (from within `explorer/frontend` subdirectory):
 $ yarn start
 ```
 
-Then go to [localhost:3100](http://localhost:3100/).
+It will take some time.
+
+After that go to [localhost:3100](http://localhost:3100/).
