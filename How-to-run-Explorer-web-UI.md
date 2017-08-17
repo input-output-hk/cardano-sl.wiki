@@ -15,8 +15,10 @@ $ ./scripts/build-explorer-frontend.sh
 
 ## Run frontend
 
-Now run explorer:
+Now run frontend (from within `explorer/frontend` subdirectory):
 
 ```
-$ 
+$ yarn start
 ```
+
+Then go to [localhost:3100](http://localhost:3100/).
