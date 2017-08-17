@@ -83,3 +83,13 @@ $ ./scripts/build/cardano-sl.sh
 ```
 
 Please note that for the first time building will take some time (probably 25 minutes or more).
+
+## Launch
+
+After build is finished you'll be able to launch different parts of Cardano SL. For example, to launch `cardano-node` (to see its help information) use this command:
+
+```
+$ stack exec -- cardano-node --help
+```
+
+For more information about Cardano SL executables please read [this chapter](https://cardanodocs.com/technical/cli-options/) in documentation.
