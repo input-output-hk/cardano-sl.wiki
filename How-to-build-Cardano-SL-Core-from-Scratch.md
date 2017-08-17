@@ -1,4 +1,4 @@
-This manual describes how to build Cardano SL Core from the source code. Tested on the clean Ubuntu 14.04.5 (64bit) installation.
+This manual describes how to build Cardano SL Core from the source code. Tested on the clean Ubuntu 14.04.5 (64bit) installation. It should work on other Linux distros and macOS as well.
 
 ## Git
 
