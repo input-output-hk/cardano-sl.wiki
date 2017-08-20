@@ -80,7 +80,7 @@ misc: 292K
 
 ### Issuers
 
-* `"i/" <> epochIndex` -> `HashMap StakeHolderId Coin` <- **TODO** add description (smth related to US, not sure)
+* `"i/" <> epochIndex` -> `HashMap StakeHolderId Coin` <- this map contains stakes of issuers of blocks. It is needed for update system. Suppose there are two competing block versions and there are some blocks with these competing block versions. They are issued by some stakeholders. We store stakes of stakeholders who issued these blocks (with competing versions). For `i`-th epoch we use `crucialSlot` for this epoch.
 
 ### Seed
 
