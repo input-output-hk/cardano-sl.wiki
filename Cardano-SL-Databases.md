@@ -66,7 +66,7 @@ TODO: Why it's not in explorer DB?
 ### Richmen
 
 * `"r/ssc/" <> epochIndex` -> `RichmenStakes` <- richmen distribution
-   * with threshold got MPC participation
+   * with threshold for MPC participation
 * `"r/us/" <> epochIndex` -> `FullRichmenData` a.k.a. `(Coin, RichmenStakes)` <- total rich stake and distribution
    * with threshold to vote for update
 * `"r/dlg/" <> epochIndex` -> `RichmenSet` a.k.a. `HashSet StakeHolderId`
