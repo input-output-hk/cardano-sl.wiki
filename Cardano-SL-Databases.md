@@ -43,9 +43,6 @@ misc: 292K
 
 ### block extra
 
-Explorer parts: *To be done*
-TODO: Why it's not in explorer DB?
-
 * `e/ls/` -> `LastBlkSlots` (description [here](https://github.com/input-output-hk/cardano-sl/blob/ac1ec4740865dffb615ce51081b7920af18576b7/node/src/Pos/Block/Slog/Types.hs#L22))
 * `"e/mc/" <> headerHash` <- `()`, key is present if block with corresponding id is in main chain
 * `"e/fl/" <> headerHash` <- `HeaderHash`
