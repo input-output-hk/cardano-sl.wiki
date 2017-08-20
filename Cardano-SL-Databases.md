@@ -61,7 +61,7 @@ TODO: Why it's not in explorer DB?
 
 ### Leaders
 
-* `"l/" <> epochIndex` -> `SlotLeaders`
+* `"l/" <> epochIndex` -> `SlotLeaders` a.k.a. `NonEmpty StakeholderId`
 
 ### Richmen
 
