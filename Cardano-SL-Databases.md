@@ -19,13 +19,13 @@ misc: 292K      .
 
 * `c/tip` -> `HeaderHash`
 * `init/gstate` -> `()`
-* `c/bot` -> `HeaderHash` ''Not updated''
+* `c/bot` -> `HeaderHash` *Not updated*
 * `c/maxsd` -> `ChainDifficulty`
 
 ### misc
 
 * `gtSecretStorageKey` -> `GtSecretStorage` <- own generated secret, for last epoch (for which secret was generated)
-* `skh/` -> ''Unused''
+* `skh/` -> *Unused, to be removed*
 * `psk/` -> `[ProxySKLight]`
 
 ### utxo
@@ -43,7 +43,7 @@ misc: 292K      .
 
 ### block extra
 
-Explorer parts: ''To be done''
+Explorer parts: *To be done*
 TODO: Why it's not in explorer DB?
 
 ### update system
@@ -78,7 +78,7 @@ TODO: Why it's not in explorer DB?
 
 ### Issuers
 
-* `"i/" <> epochIndex` -> `HashMap StakeHolderId Coin` <- TODO add description (smth related to US, not sure)
+* `"i/" <> epochIndex` -> `HashMap StakeHolderId Coin` <- **TODO** add description (smth related to US, not sure)
 
 ### Seed
 
@@ -86,7 +86,7 @@ TODO: Why it's not in explorer DB?
 
 ## Explorer DB
 
-''To be done''
+*To be done*
 
 # wallet-db
 
