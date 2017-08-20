@@ -54,7 +54,7 @@ TODO: Why it's not in explorer DB?
 * `"us/p/" <> upProposalId` -> `ProposalState` <- Proposals
 * `"us/cv/" <> applicationName` -> `NumSoftwareVersion` <- actual (confirmed) version for application
 * `"us/bvs/" <> blockVersion` -> `BlockVersionState` <- block version registry
-** For all block versions? Or confirmed? Or how?
+   * For all block versions? Or confirmed? Or how?
 * `us/adopted-block-version/` -> `(BlockVersion, BlockVersionData)` <- adopted BV
 
 ## LRC
@@ -66,15 +66,15 @@ TODO: Why it's not in explorer DB?
 ### Richmen
 
 * `"r/ssc/" <> epochIndex` -> `RichmenStakes` <- richmen distribution
-** with threshold got MPC participation
+   * with threshold got MPC participation
 * `"r/us/" <> epochIndex` -> `FullRichmenData` a.k.a. `(Coin, RichmenStakes)` <- total rich stake and distribution
-** with threshold to vote for update
+   * with threshold to vote for update
 * `"r/dlg/" <> epochIndex` -> `RichmenSet` a.k.a. `HashSet StakeHolderId`
-** with threshold to use heavyweight dlg
+   * with threshold to use heavyweight dlg
 
 ### Common
 
-*`c/epoch` -> `EpochIndex` <- epoch up to which LRC is computed
+* `c/epoch` -> `EpochIndex` <- epoch up to which LRC is computed
 
 ### Issuers
 
