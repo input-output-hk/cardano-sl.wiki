@@ -1,11 +1,11 @@
 # node-db
 
 ```
-blocks/index: 22M       .
-blocks/data: 374M       .
-gState/: 11M    .
-lrc: 2.1M       .
-misc: 292K      .
+blocks/index: 22M
+blocks/data: 374M
+gState/: 11M
+lrc: 2.1M
+misc: 292K
 ```
 ^ sample sizes, for empty blockchain generated for number of epochs
 
@@ -19,7 +19,7 @@ misc: 292K      .
 
 * `c/tip` -> `HeaderHash`
 * `init/gstate` -> `()`
-* `c/bot` -> `HeaderHash` *Not updated*
+* `c/bot` -> `HeaderHash` *Not updated, to be removed*
 * `c/maxsd` -> `ChainDifficulty`
 
 ### misc
